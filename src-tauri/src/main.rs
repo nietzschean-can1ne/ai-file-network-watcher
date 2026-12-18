@@ -2,5 +2,5 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 fn main() {
-    ai_file_monitor_lib::run()
+    ai_file_network_watcher_lib::run()
 }

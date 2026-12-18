@@ -19,7 +19,7 @@ fn mkdir(root: &Path, rel: &str) -> PathBuf {
 
 /// Collect only paths that exist under `root`, given a list of relative
 /// substrings. Returns (expected_found, missing).
-fn check_paths(root: &Path, expected: &[&str]) -> (Vec<PathBuf>, Vec<&str>) {
+fn check_paths<'a>(root: &Path, expected: &[&'a str]) -> (Vec<PathBuf>, Vec<&'a str>) {
     let mut found = vec![];
     let mut missing = vec![];
     for rel in expected {
