@@ -347,8 +347,8 @@ fn test_all_provider_host_patterns_match() {
 
     for (pattern, expected_provider, _color) in PROVIDER_HOSTS {
         // Build a realistic hostname: use the pattern directly as the host
-        let host = pattern.trim_end_matches('.');
-        match attribute_host(host) {
+        let host = if pattern.ends_with('.') { format!("{}amazonaws.com", pattern) } else { pattern.to_string() };
+        match attribute_host(&host) {
             Some((provider, _)) => {
                 assert_eq!(
                     provider, *expected_provider,
