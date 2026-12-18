@@ -1,5 +1,5 @@
 /**
- * Generates a 1024x1024 PNG icon for AI File Monitor.
+ * Generates a 1024x1024 PNG icon for AI File and Network Watcher.
  * Pure Node.js — no dependencies. Uses raw PNG encoding.
  *
  * Run: node scripts/gen-icon.mjs
