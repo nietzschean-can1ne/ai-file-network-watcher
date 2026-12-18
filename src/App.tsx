@@ -79,8 +79,6 @@ export default function App() {
     return () => unlistenNet.current?.();
   }, [filterProvider]);
 
-  const totalLive = fileLiveCount + netLiveCount;
-
   return (
     <div className={styles.app}>
       <aside className={styles.sidebar}>
