@@ -1,4 +1,4 @@
-# AI File & Network Watcher
+# AI File and Network Watcher
 
 Monitors all folders, files, and network API calls made by AI tools (Kiro, Orca, Claude, Cursor, Copilot, Codex, Gemini, Continue, Roo, Aider, and 40+ more) on Windows, macOS, and Linux. Built with Rust + Tauri + React.
 
@@ -52,7 +52,7 @@ On first launch, the app auto-detects which AI tool directories exist in your ho
 - **Stats dashboard** — total events, activity by tool (bar chart), breakdown by event type
 - **Settings** — add/remove watch paths, clear event history
 - **System tray** — runs in background, click tray icon to show dashboard
-- **SQLite storage** — all events persisted locally at `%APPDATA%\ai-file-monitor\events.db`
+- **SQLite storage** — all events persisted locally at `events.db` in the Tauri app data dir (on Windows `%APPDATA%\com.aifilenetworkwatcher.app\`, derived from the bundle identifier)
 
 ## Project structure
 

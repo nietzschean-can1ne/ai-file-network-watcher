@@ -11,7 +11,7 @@
   "app": {
     "windows": [
       {
-        "title": "AI File & Network Watcher",
+        "title": "AI File and Network Watcher",
         "width": 1200,
         "height": 800,
         "minWidth": 900,

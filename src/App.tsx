@@ -84,7 +84,7 @@ export default function App() {
       <aside className={styles.sidebar}>
         <div className={styles.logo}>
           <Radio size={22} color="#7c6af7" />
-          <span>AI Monitor</span>
+          <span>AI Watcher</span>
         </div>
 
         <nav className={styles.nav}>

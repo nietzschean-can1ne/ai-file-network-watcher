@@ -62,7 +62,7 @@ pub fn run() {
         .plugin(tauri_plugin_notification::init())
         .plugin(tauri_plugin_fs::init())
         .setup(|app| {
-            info!("AI File Monitor starting up");
+            info!("AI File and Network Watcher starting up");
 
             // Log platform info for debugging
             info!("Platform: {}", std::env::consts::OS);
@@ -110,7 +110,7 @@ pub fn run() {
 
             let _tray = TrayIconBuilder::new()
                 .menu(&menu)
-                .tooltip("AI File Monitor")
+                .tooltip("AI File and Network Watcher")
                 .on_menu_event(|app, event| match event.id.as_ref() {
                     "quit" => {
                         info!("Quit requested via tray menu");
