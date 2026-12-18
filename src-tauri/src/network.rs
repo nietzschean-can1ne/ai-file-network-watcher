@@ -150,14 +150,14 @@ pub fn all_providers() -> Vec<(&'static str, &'static str)> {
 
 // ── Seen-connection deduplicator ──────────────────────────────────────────────
 
-struct SeenConnections {
+pub(crate) struct SeenConnections {
     seen: HashMap<String, std::time::Instant>,
 }
 
 impl SeenConnections {
-    fn new() -> Self { Self { seen: HashMap::new() } }
+    pub(crate) fn new() -> Self { Self { seen: HashMap::new() } }
 
-    fn is_new(&mut self, key: &str) -> bool {
+    pub(crate) fn is_new(&mut self, key: &str) -> bool {
         let now = std::time::Instant::now();
         self.seen.retain(|_, t| t.elapsed() < Duration::from_secs(30));
         if self.seen.contains_key(key) {
