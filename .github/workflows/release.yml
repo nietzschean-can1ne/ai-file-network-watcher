@@ -108,7 +108,7 @@ jobs:
 
   publish:
     name: Publish release
-    if: github.ref_type == 'tag'
+    if: github.event_name == 'push' && github.ref_type == 'tag'
     needs: [version, build]
     runs-on: ubuntu-latest
     permissions:
