@@ -23,6 +23,25 @@ npm run tauri build
 
 The release installer will be at `src-tauri/target/release/bundle/`.
 
+## Download
+
+Get installers from the [Releases](../../releases) page:
+
+| System | File |
+| --- | --- |
+| Windows (x64) | `*_windows_x64-setup.exe` (or `*_windows_x64.msi`) |
+| macOS (Apple silicon and Intel) | `*_macos_universal.dmg` |
+| Linux (x64) | `*_linux_x64.AppImage` or `*_linux_x64.deb` |
+
+Installers are **unsigned**: Windows SmartScreen will warn ("More info" > "Run anyway"), and on macOS you must right-click the app > Open the first time. Verify downloads against `SHA256SUMS.txt`.
+
+## Cutting a release
+
+1. Bump `version` in `src-tauri/tauri.conf.json` (also `package.json` and `src-tauri/Cargo.toml`) and merge to `master`.
+2. Tag and push: `git tag v0.2.0 && git push origin v0.2.0`.
+
+The `Release` workflow fails if the tag differs from the `tauri.conf.json` version, builds all platforms, and publishes a pre-release with all installers and `SHA256SUMS.txt` only if every build succeeds. To test the build without publishing, run the `Release` workflow manually (Actions > Release > Run workflow); it uploads the installers as artifacts only.
+
 ## What it monitors
 
 On first launch, the app auto-detects which AI tool directories exist in your home folder and starts watching all of them. The full list includes:

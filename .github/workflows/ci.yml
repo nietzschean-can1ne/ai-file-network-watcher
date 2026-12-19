@@ -144,7 +144,7 @@ jobs:
         with:
           name: ai-file-network-watcher-${{ runner.os }}
           path: |
-            src-tauri/target/release/bundle/**/*.AppImage
+            src-tauri/target/release/bundle/appimage/*.AppImage
             src-tauri/target/release/bundle/**/*.deb
             src-tauri/target/release/bundle/**/*.dmg
             src-tauri/target/release/bundle/**/*.exe
