@@ -1,6 +1,6 @@
 [package]
 name = "ai-file-network-watcher"
-version = "0.1.0"
+version = "0.1.1"
 description = "Monitor files, folders, and network calls made by AI tools"
 authors = ["tlee7"]
 edition = "2021"
